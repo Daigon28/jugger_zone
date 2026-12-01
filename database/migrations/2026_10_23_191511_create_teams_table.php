@@ -15,11 +15,22 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('slug')->unique();
-            $table->string('description');
+            $table->string('image');
             $table->string('logo');
+            $table->string('description');
             $table->timestamps();
         });
     }
+
+// nombre
+// imagen del equipo
+// logo
+// descripcion
+// fecha de creacion
+
+// jugadores // players_table
+// torneos ganados  // events_table
+// redes sociales // rrss_table
 
     /**
      * Reverse the migrations.

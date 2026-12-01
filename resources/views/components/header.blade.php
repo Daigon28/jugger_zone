@@ -17,6 +17,7 @@
             <nav :class="{'flex': open, 'hidden': !open}" class="flex-col flex-grow hidden pb-4 md:pb-0 md:flex md:justify-end md:flex-row">
                 <a class="{{ $button1 }}" href="{{ route('event.index') }}">Eventos</a>
                 <a class="{{ $button1 }}" href="{{ route('team.index') }}">Equipos</a>
+                <a class="{{ $button1 }}" href="{{ route('player.index') }}">Jugadores</a>
                 {{-- <a class="{{ $button1 }}" href="{{ route('news') }}">Noticias</a>
                 <a class="{{ $button1 }}" href="{{ route('about') }}">Sobre nosotros</a>
                 <a class="{{ $button1 }}" href="{{ route('contact') }}">Contactanos</a> --}}
@@ -66,3 +67,6 @@
         </div>
     </div>
 </div>
+
+
+

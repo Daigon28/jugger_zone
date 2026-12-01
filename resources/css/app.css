@@ -23,6 +23,14 @@
 .poppins{
     font-family: Poppins;
 }
+textarea{
+    field-sizing: content;
+    min-height: 4rem;
+}
+
+.jz-base{
+    background: linear-gradient(to bottom, #145a4c, #3cd7b8b7);
+}
 
 
 .jz-title-home{
@@ -38,6 +46,21 @@
     line-height: 100%;
     letter-spacing: 0%;
     vertical-align: middle;
+}
+
+.jz-title{
+    font-weight: 700;
+    font-size: 3rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+    /* vertical-align: middle; */
+}
+.jz-subtitle{
+    font-weight:500;
+    font-size: 1.5rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+    /* vertical-align: middle; */
 }
 
 
@@ -95,6 +118,98 @@
     justify-content: center;
 }
 
+
+.delete-button{
+    
+}
+
+
+.jz-form > label{
+    color: white;
+    margin-bottom: 0.25rem;
+}
+.jz-form > input{
+    /* margin-top: 3rem; */
+    margin-bottom: 1rem;
+    background-color: #00000040;
+    border-radius: 0.5rem;
+    padding-left: 10px;
+    color: #d3d3d3af;
+}
+
+.jz-form > textarea{
+    /* margin-top: 3rem; */
+    margin-bottom: 1rem;
+    background-color: #00000040;
+    border-radius: 0.5rem;
+    padding-left: 3px;
+    color: #d3d3d3af;
+}
+
+.jz-form > select{
+    /* margin-top: 3rem; */
+    margin-bottom: 1rem;
+    background-color: #00000040;
+    border-radius: 0.5rem;
+    padding-left: 3px;
+    color: #d3d3d3af;
+}
+
+.jz-form{
+    margin-left: 20rem;
+    margin-right: 20rem;
+    padding: 4rem;
+    background-color: #00000040;
+    border-radius: 1rem;
+    /* border: 2px solid #19584c; */
+}
+
+.jz-carousel-card{
+    /* Equivalente a snap-center */
+    scroll-snap-align: center;
+    
+    /* Equivalente a shrink-0 */
+    flex-shrink: 0;
+    
+    /* Equivalente a relative */
+    position: relative;
+    
+    /* Equivalente a w-64 (16rem = 256px) */
+    width: 16rem;
+    
+    /* Equivalente a h-96 (24rem = 384px) */
+    height: 24rem;
+    
+    /* Equivalente a rounded-3xl (aprox. 1.5rem o 24px) */
+    border-radius: 1.5rem;
+    
+    /* Equivalente a overflow-hidden */
+    overflow: hidden;
+    
+    /* Equivalente a shadow-lg */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+    
+    /* Equivalente a border border-gray-200 */
+    border-width: 1px;
+    border-style: solid;
+    border-color: #e5e7eb;
+}
+
+/* Equivalente a la variante group (para efectos hover en elementos internos) */
+.card-slider-item:hover {
+    /* Aquí puedes poner estilos si usabas group-hover */
+}
+
+
+
+
+
+
+
+
+/* ----------------------------- */
+
+
 .prueba{
-    color: #000000b2;
+    color: #3CD7B870;
 }

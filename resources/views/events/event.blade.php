@@ -2,17 +2,20 @@
 
     <x-slot name="title"> JuggerZone [Evento {{ $event->title }}] </x-slot>
 
-    <a href="/events/create"> Crear evento </a>
+    {{-- <p class="jz-subtitle-home mb-10">
+        <a href="{{ route('event.create') }}" > Crear evento </a>
+    </p> --}}
 
-    <br>
-    <br>
-    <br>
+    <div class="jz-showcase">
+        <div class="jz-title">{{ $event->title }} </div>
+        
+        <div >Descripcion {{ $event->description }} </div>
+        <div>Ubicacion {{ $event->location }} </div>
+        <div>Hora de inicio {{ $event->start_time }} </div>
+        <div>Hora de finalizacion {{ $event->end_time }} </div>
+        <div>Fecha: {{ \Carbon\Carbon::parse($event->date)->format('d-m-Y') }}</div>
+    </div>
 
-    <p>Mirando evento: {{ $event->title }} </p>
-    <p>Descripcion {{ $event->description }} </p>
-    <p>Ubicacion {{ $event->location }} </p>
-    <p>Hora de inicio {{ $event->start_time }} </p>
-    <p>Hora de finalizacion {{ $event->end_time }} </p>
-    <p>Fecha: {{ $event->date->format('d/m/Y') }}</p>
+    
  
 </x-base>

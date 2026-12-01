@@ -13,7 +13,7 @@
 </head>
 
 <body> 
-    <div class="min-h-screen bg-gray-700">
+    <div class="min-h-screen">
         
         <x-header>
             <x-slot name="button1"> tpx-4 py-2 mt-2 text-sm font-semibold bg-transparent rounded-lg 
@@ -22,16 +22,19 @@
                 hover:text-gray-900 hover:bg-gray-200 
                 focus:text-gray-900 focus:bg-gray-200 focus:outline-none focus:shadow-outline </x-slot>
         </x-header>
-        
-        
-        @if (!request()->routeIs('home'))
-            <div class="py-20 px-20"> 
+
+        @php
+            // Defines el array con los nombres de las rutas que quieres evaluar
+            $routesWithPadding = ['home', 'team.show'];
+        @endphp
+
+        @if (request()->routeIs($routesWithPadding))
+            {{ $slot }}
+        @else
+            <div class="py-20 px-20 jz-base"> 
                 {{ $slot }}
             </div>
-        @else
-            {{ $slot }}
         @endif
-
 
         <x-footer></x-footer>
     </div>

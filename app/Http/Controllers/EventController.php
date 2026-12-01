@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Event;
+use App\Models\Team;
 use Carbon\Carbon;
 use Illuminate\Http\Request;
 
@@ -30,45 +31,30 @@ class EventController extends Controller
             'date' => 'required'
         ]);
 
-        
-
         $event = new Event();
         Event::create($request->all());
-
-        // $event->title       = $request->title ;
-        // $event->slug        = $request->slug ;
-        // $event->description = $request->description ;
-        // $event->location    = $request->location ;
-        // $event->start_time  = $request->start_time ;
-        // $event->end_time    = $request->end_time ;
-        // $event->date        = $request->date ;
-
-        // return $event;
-        $event->save();
 
         return redirect()->route('event.index');
     }
 
     public function edit(Event $event){ // editar evento
-        // $event = Event::find($event);
-        return view('events.create',compact("event"));
+        $teams = Team::orderBy('id','desc')->get();
+        return view('events.create',compact("event","teams"));
     }
     public function update(Event $event, Request $request){ // update info7 evento
         // $event = Event::find ($event);
+        
+        $request->validate([
+            'title' => 'required',
+            'slug' => 'required',
+            'description' => 'required',
+            'location' => 'required',
+            'start_time' => 'required',
+            'end_time' => 'required',
+            'date' => 'required'
+        ]);
 
-        Event::create($request->all());
-
-        // $event->title       = $request->title;
-        // $event->slug        = $request->slug;
-        // $event->description = $request->description;
-        // $event->location    = $request->location ;
-        // $event->start_time  = $request->start_time ;
-        // $event->end_time    = $request->end_time ;
-        // $event->date        = $request->date;
-
-        // dd($event);
-        // exit;
-        $event->save();
+        $event->update($request->all());
         
         return redirect()->route('event.index');
     }

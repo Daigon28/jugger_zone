@@ -20,6 +20,9 @@ return new class extends Migration
             $table->time('start_time');
             $table->time('end_time');
             $table->date('date');
+            $table->string('winner')->nullable();
+            $table->string('second')->nullable();
+            $table->string('third')->nullable();
             $table->timestamps();
         });
     }
